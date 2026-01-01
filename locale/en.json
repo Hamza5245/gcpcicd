@@ -1,0 +1,401 @@
+{
+  "Navbar": {
+    "Home": "Home",
+    "How it work": "How it works",
+    "About Us": "About Us",
+    "Blog": "Blog",
+    "Contact": "Contact us",
+    "Company": "Company",
+    "Pricing": "Pricing",
+    "create-account": "Join a circle",
+    "Login": "Login",
+    "FreeResource": "Free Resource"
+  },
+  "Hero": {
+    "Title": "Collaborative circles, fun missions, and clear progress.",
+    "CTA_Button": "Join a Circle Now",
+    "Watch": "Watch how it works",
+    "Testimonials": "Trusted by motivated students & educators",
+    "Subtitle": "Join classmates, practice with engaging challenges, and see your growth — so you never feel lost studying alone."
+  },
+  "resource": {
+    "Title": "Get free and valuable resources to support your learning.",
+    "Subtitle": "Join classmates, practice with engaging challenges, and see your growth — so you never feel lost studying alone."
+  },
+  "about": {
+    "Title": "We understand the struggle  and we built a better way.",
+    "subtitle": "Created by educators and learners, StudyCircle helps students stay consistent, collaborate with peers, and feel proud of their progress.",
+    "AboutCTA1": "Start your journey",
+    "CTATitle": "Want to partner or pilot?",
+    "CTASubTitle": "We’re partnering with schools, universities, and educators in Qatar and beyond.",
+    "CTABtn1": "Contact Us",
+    "CTABtn2": "Learn More",
+    "ourValue": "What we value",
+    "Team&Advisors": "Team & Advisors",
+    "milestones": "Milestones",
+    "milestonesSubtitle": "Educators, technologists, and parents — aligned on one goal: better learning, together.",
+    "TeamSubTitle": "Educators, technologists, and parents — aligned on one goal: better learning, together.",
+    "AboutCTA2": "Meet the team",
+    "features": [
+      "Collaborate in real-time with peers",
+      "Track your progress and achievements",
+      "Engage with gamified quizzes and challenges"
+    ],
+    "AboutPage": {
+      "Hero": {
+        "title": "We’re building the most motivating way to learn together.",
+        "subtitle": "StudyCircle turns studying into teamwork. We help students form small circles, complete focused missions, and see their progress clearly."
+      },
+      "InfoCards": [
+        {
+          "title": "Our Mission",
+          "description": "Empower every learner to achieve more through collaboration, accountability, and joyful practice."
+        },
+        {
+          "title": "Our Vision",
+          "description": "A world where studying feels social, meaningful, and measurable — for every student, everywhere."
+        },
+        {
+          "title": "What We Value",
+          "description": "Students first • Motivation by design • Trust & privacy • Evidence-based"
+        }
+      ],
+      "Values": {
+        "sectionTitle": "Our Values",
+        "items": [
+          {
+            "title": "Students first",
+            "description": "Every decision starts with learner outcomes."
+          },
+          {
+            "title": "Trust & privacy",
+            "description": "We protect learner data and promote safe collaboration."
+          },
+          {
+            "title": "Motivation by design",
+            "description": "Small wins, clear goals, visible progress."
+          },
+          {
+            "title": "Evidence-based",
+            "description": "We use proven learning science and iterate with real classrooms."
+          }
+        ]
+      },
+      "LonelyToCircles": {
+        "title": "From lonely study sessions to powerful circles.",
+        "body1": "We started StudyCircle after seeing students lose motivation studying alone — even the brightest ones. Classmates wanted structured practice, friendly accountability, and a way to see real improvement.",
+        "body2": "So we built circles: small, supportive groups with weekly missions and a shared view of progress. The results were immediate — more consistency, more confidence, and better outcomes.",
+        "quote": "Learning thrives in small, supportive circles, where progress is visible and wins are shared."
+      },
+      "Milestones": {
+        "sectionTitle": "Our Journey",
+        "sectionSubtitle": "From idea to impact — step by step, with real classrooms and real students.",
+        "items": [
+          {
+            "title": "Milestone 1",
+            "description": "Prototype validated with pilot classrooms"
+          },
+          {
+            "title": "Milestone 2",
+            "description": "Gamified missions & progress dashboard"
+          },
+          {
+            "title": "Milestone 3",
+            "description": "Teacher tools for classes, circles & analytics"
+          },
+          {
+            "title": "Milestone 4",
+            "description": "Bilingual (EN/AR) with RTL support"
+          }
+        ],
+        "ctaTitle": "Want to partner or pilot?",
+        "ctaSubtitle": "We’re partnering with schools, universities, and educators in Qatar and beyond.",
+        "ctaPrimary": "Join the Circle",
+        "ctaSecondary": "Learn More"
+      }
+    }
+  },
+  "SimpleStep": {
+    "Title": "A simple plan to get results",
+    "Subtitle": "Without clear practice and feedback, students waste time, lose focus, and fall behind.",
+    "StartFree": "Start Free",
+    "step": {
+      "1": {
+        "title": "Join a Circle",
+        "description": "Find classmates who share your goals."
+      },
+      "2": {
+        "title": "Practice Missions",
+        "description": "Complete fun quizzes and challenges together."
+      },
+      "3": {
+        "title": "Track Progress",
+        "description": "See your improvement and celebrate milestones."
+      }
+    }
+  },
+  "Pricing": {
+    "pricingOptions": {
+      "title": "Choose Plan That’s Right For You",
+      "description": "Choose plan that works best for you, feel free to contact us"
+    },
+    "student": "I'm Student",
+    "teacher": "I'm Teacher"
+  },
+  "FAQ": {
+    "Title": "Questions? answered",
+    "question": [
+      {
+        "question": "What is a circle?",
+        "answer": "A small, supportive group of learners with shared goals and weekly missions."
+      },
+      {
+        "question": "What are missions?",
+        "answer": "Short, focused practice tasks designed to build skills and keep you on track."
+      },
+      {
+        "question": "Can I start for free?",
+        "answer": "Yes! You can join a circle and try missions completely free."
+      }
+    ]
+  },
+  "Footer": {
+    "logo": {
+      "alt": "CoLearnnia Logo"
+    },
+    "tagline": "Learn Together, Succeed Together",
+    "columns": [
+      {
+        "title": "Support",
+        "links": ["Help centre", "Account information", "About", "Contact us"]
+      },
+      {
+        "title": "Help and Solution",
+        "links": [
+          "Talk to support",
+          "Support docs",
+          "System status",
+          "Covid response"
+        ]
+      },
+      {
+        "title": "Product",
+        "links": ["Update", "Security", "Beta test", "Pricing product"]
+      }
+    ],
+    "copyright": "CoLearnnia. Copyright and rights reserved",
+    "legalLinks": ["Terms and conditions", "Privacy Policy"]
+  },
+  "CTA": {
+    "CTA2": "Try a Free Mission",
+    "CTA": "Join a Circle Now",
+    "Title": "Ready to achieve more, together?",
+    "titleCard1": "Without StudyCircle",
+    "features1": [
+      "Study alone and lose focus",
+      "No clear progress or feedback",
+      "Motivation fades; results suffer"
+    ],
+    "titleCard2": "With StudyCircle",
+    "features2": [
+      "Learn together, stay consistent",
+      "Practice smarter with missions",
+      "See evidence of progress & feel proud"
+    ]
+  },
+  "how-it-work": {
+    "Title": "Learning Together Made Simple",
+    "CTA_Button": "Join a Circle Now",
+    "Watch": "Watch how it works",
+    "A Circle in Action": "A Circle in Action",
+    "EachCircle": "Each circle has weekly goals, missions, and a shared progress view so everyone stays on track.",
+    "Subtitle": "StudyCircle turns studying into teamwork. Learn in circles, complete missions, and track your progress all in one fun, collaborative space.",
+    "features": [
+      "Accountability through small groups",
+      "Motivation via visible wins",
+      "Clarity with simple progress tracking"
+    ],
+    "CTATitle": "Ready to Achieve More, Together?",
+    "Try a Free Mission": "Try a Free Mission",
+    "studentDesc": "Three simple steps to achieve more — together.",
+    "teacherDesc": "Create classes, organize circles, assign missions, and track progress.",
+    "studentTitle": "How StudyCircle Works",
+    "teacherTitle": "How StudyCircle Works for Teachers",
+    "stepStudent": {
+      "1": {
+        "title": "Join a Circle",
+        "description": "Find peers who share your goals and set your weekly rhythm."
+      },
+      "2": {
+        "title": "Complete Missions",
+        "description": "Practice with short quizzes and challenges designed for mastery."
+      },
+      "3": {
+        "title": "Track Progress",
+        "description": "See your improvement and celebrate milestones."
+      }
+    },
+    "stepTeacher": {
+      "1": {
+        "title": "Create Classes",
+        "description": "Set class name, subjects, and enrollment options."
+      },
+      "2": {
+        "title": "Create Circles in the Class",
+        "description": "Group students into small circles by level or goal."
+      },
+      "3": {
+        "title": "Assign Missions",
+        "description": "Publish quizzes and challenges with deadlines and auto‑grading."
+      },
+      "4": {
+        "title": "Track Progress",
+        "description": "See analytics by class, circle, and student to guide support.."
+      }
+    }
+  },
+  "tabs": {
+    "student": "For Student",
+    "teacher": "For Teacher"
+  },
+
+  "Testimonial": {
+    "Title": "What students say"
+  },
+  "Contact": {
+    "Title": "Built for Educators & Learners",
+    "Subtitle": "Whether you're a teacher, student, school, or partner, we’re here to support you every step of the way.",
+    "CTA_Button": "Send Message",
+    "title": "Want to reach out directly?",
+    "description": "Whether you're a teacher, student, school, or partner, we're here to support you every step of the way.",
+    "socialTitle": "Follow us on social media",
+    "ctaButton": "Send Message",
+    "fields": [
+      { "label": "Name*", "name": "from_name", "placeholder": "Name" },
+      {
+        "label": "Email*",
+        "name": "from_email",
+        "placeholder": "Email"
+      },
+      {
+        "label": "Phone*",
+        "name": "from_phone",
+        "placeholder": "(123) 456 - 7890"
+      },
+      { "label": "School", "name": "from_school", "placeholder": "School" }
+    ],
+    "toast": {
+      "sending": "Sending your message...",
+      "success": "Your message has been sent successfully!",
+      "error": "Something went wrong. Please try again later."
+    },
+    "messageLabel": "Message*",
+    "messagePlaceholder": "Type your message here..."
+  },
+  "Blog": {
+    "Title": "Learning That Works",
+    "category": "Category",
+    "subtitle-blog": "Discover how analytics can enhance teaching effectiveness and support the learning experience in study circles",
+    "blog-card-heading": "How to use analytics in teaching in study circles",
+    "blog-title": "Latest articles",
+    "Subtitle": "Our blog is where we share smart, practical ideas to help educators and students thrive. Whether you're just starting or already deep into group-based learning, there’s something here for you."
+  },
+  "Articles": [
+    {
+      "id": 1,
+      "slug": "collaborative-learning",
+      "title": "🌍 Collaborative Learning: Achieving More, Together!",
+      "description": "Collaborative learning is more than just studying in groups — it is about building knowledge together. When students share ideas, challenge each other's thinking, and solve problems as a team, they gain deeper understanding and stronger communication skills. Teachers play a key role in guiding this process by creating activities that encourage teamwork, discussion, and reflection. For students, working collaboratively improves critical thinking, creativity, and confidence. For teachers, it provides a chance to see different perspectives and identify where students need more support. Together, collaborative learning makes education an active, engaging, and rewarding journey.",
+      "imageUrl": "/images/png/image 326.png",
+      "category": "Case Studies",
+      "author": "Sarah Johnson",
+      "date": "Oct 24, 2025",
+      "categories": ["case-studies", "classroom"]
+    }
+  ],
+  "studyValue": {
+    "Title": "Studying alone is exhausting & unmotivating.",
+    "Subtitle": "Without clear practice and feedback, students waste time, lose focus, and fall behind.",
+    "feature": [
+      {
+        "title": "Studying alone",
+        "desc": "No structure or accountability"
+      },
+      {
+        "title": "No feedback",
+        "desc": "Hard to know if you’re improving"
+      },
+      {
+        "title": "Low motivation",
+        "desc": "Progress isn’t visible or rewarding"
+      }
+    ]
+  },
+  "login": {
+    "title": "Join the study circle by signing in",
+    "emailLabel": "Email",
+    "emailPlaceholder": "Enter your email",
+    "passwordLabel": "Password",
+    "passwordPlaceholder": "**************",
+    "forgotPassword": "Forget your password?",
+    "signInButton": "Sign in",
+    "signingInButton": "Signing in...",
+    "noAccountText": "Don't have an account?",
+    "signUpHere": "Sign up here",
+    "footerText": "By signing in, you are agreeing to our",
+    "privacyPolicy": "privacy policy",
+    "terms": "terms",
+    "showPassword": "Show password",
+    "hidePassword": "Hide password"
+  },
+  "signup": {
+    "title": "Let's create an account for you",
+
+    "selectRole": "Select your role",
+    "student": "Student",
+    "teacher": "Teacher",
+
+    "firstName": "First name",
+    "firstNamePlaceholder": "Enter your first name",
+    "lastName": "Last name",
+    "lastNamePlaceholder": "Enter your last name",
+
+    "email": "Email",
+    "emailPlaceholder": "Enter your email",
+
+    "gender": "Select Gender",
+    "selectGender": "Select Gender",
+    "male": "Male",
+    "female": "Female",
+
+    "level": "Select Your Level",
+    "selectLevel": "Select Level",
+
+    "curriculum": "Select Your Curriculum",
+    "selectCurriculum": "Select Curriculum",
+
+    "city": "Select your city",
+    "selectCity": "Select City",
+
+    "school": "Select the school",
+    "selectSchool": "Select School",
+
+    "createPassword": "Create password",
+    "confirmPassword": "Confirm password",
+
+    "signUp": "Sign up",
+    "creatingAccount": "Creating account...",
+
+    "alreadyHaveAccount": "Already in the circle?",
+    "signInHere": "Sign in here",
+
+    "footerText": "By creating an account, you are agreeing to our",
+    "privacyPolicy": "privacy policy",
+    "terms": "terms",
+
+    "showPassword": "Show password",
+    "hidePassword": "Hide password",
+    "showConfirmPassword": "Show confirm password",
+    "hideConfirmPassword": "Hide confirm password"
+  }
+}

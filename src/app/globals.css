@@ -1,0 +1,246 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Inter";
+  src: url("/font/Inter.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Almarai-ExtraBold";
+  src: url("/font/Almarai-ExtraBold.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Almarai-Bold";
+  src: url("/font/Almarai-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Almarai-Regular";
+  src: url("/font/Almarai-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme inline {
+  --color-background: #193c51;
+  --color-brand: #76a136;
+  --color-heading: #193c51;
+  --color-text-primary: #1a1a1a;
+  --color-paragraph: #8b8b8a;
+
+  --color-secondary: #fc7a1a;
+  --color-third: #cb9746;
+
+  --font-inter: "Inter", sans-serif;
+
+  --breakpoint-lg: 1400px;
+  --breakpoint-md: 1250px;
+  --breakpoint-tab: 767px;
+  --breakpoint-sm: 320px;
+
+  --text-xs: 0.875rem; /* 14px */
+  --text-sm: 1rem; /* 16px */
+  --text-lg: 1.125rem; /* 18px */
+  --text-xl: 1.25rem; /* 20px */
+  --text-2xl: 1.5rem; /* 24px */
+}
+
+/* globals.css */
+
+/* .arabic .font-inter {
+  font-family: "Cairo", sans-serif !important;
+} */
+.arabic .font-extrabold {
+  font-family: "Almarai-ExtraBold", sans-serif !important;
+}
+.arabic .font-bold {
+  font-family: "Almarai-ExtraBold", sans-serif !important;
+}
+.arabic .font-normal {
+  font-family: "Almarai-Regular", sans-serif !important;
+}
+body {
+  font-family: "Inter", sans-serif;
+  direction: ltr;
+}
+
+/* When Arabic locale is active */
+body.arabic {
+  font-family: "Almarai-Regular", sans-serif !important;
+  direction: rtl;
+}
+
+/* Optional: override specific components */
+body.arabic .font-inter {
+  font-family: "Almarai-Regular", sans-serif !important;
+}
+/* Required for SplitText slide-in effect */
+.line {
+  overflow: hidden;
+  display: block;
+}
+.go-corner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  width: 352px;
+  height: 352px;
+  overflow: hidden;
+  top: -100px;
+  left: 0;
+  background-color: var(--color-third);
+  border-radius: 0 4px 82px 0px;
+}
+
+.auth-card {
+  border-radius: 16px;
+  padding: 32px;
+  width: 100%;
+  max-width: 480px;
+  box-shadow: 0px 4px 24px rgba(0, 0, 0, 0.05);
+}
+
+.auth-card .back-arrow {
+  font-size: 24px;
+  color: #333;
+  margin-bottom: 20px;
+  cursor: pointer;
+  width: fit-content;
+}
+
+.auth-card h1 {
+  font-size: 24px;
+  font-weight: 600;
+  color: #1a1f36;
+  margin-bottom: 32px;
+}
+
+.auth-card .sub-heading {
+  font-size: 14px;
+  color: #5f6368;
+  margin-bottom: 30px;
+}
+
+.form-group {
+  margin-bottom: 24px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 14px;
+  font-weight: 500;
+  color: #1a1f36;
+  margin-bottom: 8px;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  font-size: 14px;
+  color: #1a1f36;
+  background: #ffffff;
+  transition: all 0.2s;
+}
+
+.form-group input::placeholder {
+  color: #6b7280;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  outline: none;
+  border-color: #1a1f36;
+  box-shadow: 0 0 0 1px #1a1f36;
+}
+
+.forgot-link {
+  display: block;
+  text-align: right;
+  font-size: 13px;
+  color: #1a73e8;
+  text-decoration: none;
+  margin-top: -10px;
+  margin-bottom: 20px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.primary-button {
+  width: 100%;
+  padding: 12px;
+  background: #1a1f36;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.primary-button:hover {
+  background: #2d3548;
+}
+
+.primary-button:disabled {
+  background: #e5e7eb;
+  cursor: not-allowed;
+}
+
+.secondary-link {
+  text-align: center;
+  margin-top: 24px;
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.secondary-link a {
+  color: #1a1f36;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.secondary-link a:hover {
+  text-decoration: underline;
+}
+
+.footer-text {
+  text-align: center;
+  margin-top: 24px;
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.footer-text a {
+  color: #1a1f36;
+  text-decoration: none;
+}
+
+.footer-text a:hover {
+  text-decoration: underline;
+}
+
+/* globals.css (or any global stylesheet) */
+/* ── Custom pill pagination ── */
+.swiper-pagination-custom .swiper-pagination-bullet {
+  @apply w-2 h-2 rounded-full bg-gray-300 opacity-100 transition-all duration-300;
+}
+.swiper-pagination-custom .swiper-pagination-bullet-active {
+  @apply w-[20px] bg-[#0A2E5A]; /* dark‑blue pill */
+}
